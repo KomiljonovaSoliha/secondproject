@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.headercontainer {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    height: 50px;
+    display: flex;
+    align-items: center;
+
+
+}
+
+header {
+    padding-top: 55px;
+}
+
+.headermenu li {
+    list-style: none;
+}
+
+.headermenu a {
+    text-decoration: none;
+    color: #363853;
+}
+
+.headermenu span {
+    color: #FF6838;
+}
+
+.headermenu {
+    display: flex;
+    gap: 60px;
+    margin-left: 467px;
+
+
+}
+
+.headerbtn {
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #FF7A50;
+    border: none;
+    margin-left: 34px;
+    color: white;
+
+
+}
+
+.foodeliverybox {
+    display: flex;
+
+}
+
+.foodeliveryright {
+    margin-top: 52px;
+
+
+
+}
+
+.firstsectionbtn {
+    width: 163px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #FF7A50;
+    color: white;
+    border: none;
+
+
+}
+
+.foodeliveryleft {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+    margin-top: 213px;
+    margin-left: 95px;
+
+
+}
+
+.deliveryleftext {
+    font-family: 'Rubik';
+    font-weight: 500;
+    font-size: 66px;
+    line-height: 100%;
+    color: #363853;
+
+
+
+}
+
+.firstsectiontitle {
+    color: #FF7A50;
+}
+
+.firstsectionparagraf {
+    font-family: 'Rubik';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    width: 450px;
+    color: #363853;
+}
+
+.couriercontainer {
+    display: flex;
+    max-width: 1212px;
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.couriercontainertext {
+    width: 449px;
+    height: 497px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-bottom-left-radius: 30px;
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 137px;
+
+
+}
+
+.couriertitle {
+    color: #363853;
+    width: 384px;
+    height: 100px;
+    margin-bottom: 95px;
+
+
+
+}
+
+.title {
+    color: #FF7A50;
+
+}
+
+.courierparagraf {
+    margin-bottom: 140px;
+    font-family: 'Rubik';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #363853;
+
+}
+
+.courierbtn {
+    width: 176px;
+    height: 58px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-bottom-left-radius: 30px;
+    border: none;
+    background-color: #FF7A50;
+    color: white;
+
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.promocontainer {
+    max-width: 1170px;
+    width: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    gap: 43px;
+}
+
+h2 {
+    color: #363853;
+}
+
+.entertext {
+    width: 361;
+    height: 118px;
+    background-color: #FFFFFF;
+
+}
+
+.project {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.timer {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-family: 'Rubik';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    color: #363853;
+
+
+}
+
+.tajriba {
+    width: 22px;
+    height: 22px;
+    margin-top: 15px;
+
+}
+
+.onlaynmarketcontainer {
+    max-width: 1174px;
+    width: 100%;
+    height: 480px;
+    margin: 0 auto;
+    display: flex;
+
+    margin-top: 162px;
+    gap: 20px;
+}
+
+.onlaynmarketleft {
+    width: 538px;
+    height: 174px;
+
+    margin-top: 119px;
+
+}
+
+.marketlefttext {
+    font-family: 'Rubik';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #363853;
+
+
+}
+
+.marketleftminitext {
+    color: #363853;
+}
+
+footer {
+    width: 1170px;
+    height: 312px;
+    background-color: #FF7A50;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-top: 110px;
+    padding: 59px 165px;
+}
+
+.footertitle {
+    font-family: 'Rubik';
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 100%;
+    text-align: center;
+    color: white;
+    
+
+}
+
+.form input {
+    width: 838px;
+    height: 78px;
+    border-radius: 70px;
+
+}
+
+.form button {
+    width: 191px;
+    height: 58px;
+    border-radius: 70px;
+    border-width: 1px;
+    color: white;
+    background-color: #FF7A50;
+
+}
+
+.form{
+    display: flex;
+
+
+}
